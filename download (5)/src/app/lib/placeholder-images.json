@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract digital paper splitting visualization",
+      "imageUrl": "https://picsum.photos/seed/atomize1/1200/800",
+      "imageHint": "digital paper"
+    },
+    {
+      "id": "feature-ai",
+      "description": "AI analysis visualization",
+      "imageUrl": "https://picsum.photos/seed/atomize2/600/400",
+      "imageHint": "ai logic"
+    }
+  ]
+}
